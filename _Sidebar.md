@@ -1,0 +1,1 @@
+[Mitra Whitepaper](https://github.com/MAPAis/docs/wiki/Mitra)
